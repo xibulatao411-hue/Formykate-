@@ -1,0 +1,230 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A Little Something for Kate</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main class="container">
+
+        <!-- PAGE 1: WELCOME -->
+        <section class="page active" id="welcomePage">
+
+            <div class="card">
+                <div class="decoration">🌿</div>
+
+                <p class="small-text">A LITTLE SURPRISE FOR YOU</p>
+
+                <h1>Hey, Kate! ♡</h1>
+
+                <p class="description">
+                    I made something special for you.
+                    It's nothing extravagant, just a little
+                    something from me to you.
+                </p>
+
+                <p class="sub-description">
+                    I hope this makes you smile.
+                </p>
+
+                <button class="main-button" onclick="showPage('passwordPage')">
+                    Open My Surprise ♡
+                </button>
+
+                <p class="footer-text">
+                    Made with care, just for you.
+                </p>
+            </div>
+
+        </section>
+
+
+        <!-- PAGE 2: PASSWORD -->
+        <section class="page" id="passwordPage">
+
+            <div class="card">
+
+                <div class="lock-icon">🔐</div>
+
+                <p class="small-text">JUST ONE LITTLE THING</p>
+
+                <h1>A Little Secret</h1>
+
+                <p class="description">
+                    Before you enter, there's something
+                    you need to know.
+                </p>
+
+                <form id="passwordForm">
+
+                    <input
+                        type="password"
+                        id="passwordInput"
+                        placeholder="Enter the password"
+                        autocomplete="off"
+                        required
+                    >
+
+                    <p id="passwordError" class="error-message"></p>
+
+                    <button type="submit" class="main-button">
+                        Unlock My Surprise ♡
+                    </button>
+
+                </form>
+
+                <p class="footer-text">
+                    A little hint: it's a special date. 🌷
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- PAGE 3: QUESTION -->
+        <section class="page" id="questionPage">
+
+            <div class="card question-card">
+
+                <div class="heart-icon">♡</div>
+
+                <p class="small-text">
+                    I HAVE SOMETHING TO ASK YOU
+                </p>
+
+                <h1>Kate,</h1>
+
+                <p class="question-text">
+                    Will you be my Valentine?
+                </p>
+
+                <p class="description">
+                    I'd really love to make more
+                    beautiful memories with you. 💚
+                </p>
+
+                <div class="button-arena" id="buttonArena">
+
+                    <button
+                        class="yes-button"
+                        onclick="showPage('messagePage')"
+                    >
+                        YES! 💚
+                    </button>
+
+                    <button
+                        class="no-button"
+                        id="noButton"
+                    >
+                        NO
+                    </button>
+
+                </div>
+
+                <p class="footer-text">
+                    Choose wisely... hehe. ♡
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- PAGE 4: PERSONAL MESSAGE -->
+        <section class="page message-page" id="messagePage">
+
+            <div class="letter-card">
+
+                <div class="letter-decoration">♡</div>
+
+                <p class="small-text">A LETTER FOR YOU</p>
+
+                <h1>Dear Kate,</h1>
+
+                <div class="letter-content">
+
+                    <p>
+                        I just want to take this opportunity
+                        to tell you something.
+                    </p>
+
+                    <p>
+                        First, I'm sorry if I've been a little
+                        busy lately and haven't been giving you
+                        as much time as I would want to. I know
+                        there are times when I get caught up
+                        with things, but I hope you don't think
+                        that my interest in you is slowly fading.
+                        Because it isn't. I'm still genuinely
+                        interested in you, and I want you to
+                        know that I'm serious about getting
+                        to know you.
+                    </p>
+
+                    <p>
+                        There's still so much I want to learn
+                        about you. I want to know your thoughts,
+                        your dreams, your little habits, the
+                        things that make you happy, and even
+                        the things you find difficult to talk
+                        about. I don't want to know just the
+                        good parts of you. I want to understand
+                        you as a person, little by little.
+                    </p>
+
+                    <p>
+                        And honestly, I think I'm falling in
+                        love with you. I'm not saying this just
+                        because it sounds nice. I genuinely
+                        feel something for you, and I want to
+                        give this connection a real chance.
+                        I'm not here just to waste your time
+                        or make empty promises.
+                    </p>
+
+                    <p>
+                        I know I still have a lot to learn about
+                        you, and I hope you know that I'm willing
+                        to take my time. I may get busy sometimes,
+                        but my intentions remain the same.
+                        I want to know you more, understand you
+                        better, and hopefully become someone
+                        you can feel comfortable and secure with.
+                    </p>
+
+                    <p>
+                        I'm really glad I got the chance to
+                        know you, and I hope this is only the
+                        beginning of something beautiful
+                        between us.
+                    </p>
+
+                </div>
+
+                <div class="letter-ending">
+
+                    <p>With sincerity,</p>
+
+                    <h2>
+                        Someone who wants to know you more. 💚
+                    </h2>
+
+                </div>
+
+                <div class="letter-decoration">♡</div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
